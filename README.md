@@ -19,7 +19,10 @@ Este projeto é um site de portfólio pessoal desenvolvido para apresentar um po
 
 ## Como executar
 
-Baixe ou clone este repositório e abra o arquivo `index.html` no navegador.
+Baixe ou clone este repositório 
+Abra a pasta do projeto
+Abra o arquivo `index.html` no navegador.
+
 
 ## Autor
 
