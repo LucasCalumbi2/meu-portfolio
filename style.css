@@ -1,0 +1,211 @@
+body {
+    background-color: #111B2B;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    width: fit-content;
+    margin: 20px auto 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+
+    display: flex;
+    gap: 15px;
+}
+.navbar a {
+    background-color: #152338;
+    border: 1px solid #080F1A;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.navbar a:hover {
+    background-color: #1E3048;
+    border-color: #38BDF8;
+    transform: translateY(-2px);
+}
+h1 {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 10px;
+}
+.sobre-mim {
+    margin-top: 45px;
+    margin-left: 180px;
+    margin-right: 100px;
+}
+.sobre-mim h2 {
+    color: white;
+    font-size: 40px;
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    line-height: 1.2;
+}
+.texto-sobre p:first-child {
+    margin-top: 5px;
+}
+.conteudo-sobre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.texto-sobre {
+    flex: 1;
+    max-width: 750px;
+}
+.texto-sobre p {
+    color: #C5CCD6;
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: left;
+    margin-bottom: 15px;
+}
+.foto-perfil {
+    width: 360px;
+    height: 360px;
+    flex-shrink: 0;
+    margin-right: 80px;
+    border-radius: 50%;
+    padding: 6px;
+    border: 3px solid #38BDF8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+    overflow: hidden;
+}
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.linguagens {
+    margin-top: 80px;
+    margin-left: 180px;
+    margin-right: 100px;
+    margin-bottom: 60px;
+}
+.linguagens h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+.lista-linguagens {
+    display: grid;
+    grid-template-columns: repeat(4, 145px);
+    justify-content: start;
+    gap: 18px;
+}
+.linguagem {
+    background-color: #0B1422;
+    color: #C5CCD6;
+    width: 145px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #1E3048;
+    border-radius: 7px;
+    font-size: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+.linguagem:hover {
+    background-color: #1E3048;
+    border-color: #38BDF8;
+    color: white;
+}
+.interesses {
+    margin-top: 60px;
+    margin-left: 180px;
+    margin-right: 100px;
+    margin-bottom: 60px;
+}
+.interesses h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.interesses p {
+    color: #C5CCD6;
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: left;
+    max-width: 900px;
+}
+h1,
+.sobre-mim h2,
+.linguagens h2,
+.interesses h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+.pagina-projetos {
+    margin: 50px 180px;
+}
+.pagina-projetos h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    color: white;
+    text-align: left;
+    margin-bottom: 15px;
+}
+.introducao-projetos {
+    color: #C5CCD6;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 850px;
+    margin-bottom: 40px;
+}
+.lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    justify-content: center;
+    column-gap: 100px;
+    row-gap: 55px;
+}
+.projeto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+.projeto img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #1E3048;
+    margin-bottom: 18px;
+}
+.projeto h2 {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+.projeto p {
+    color: #C5CCD6;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+.projeto a {
+    color: #38BDF8;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.projeto a:hover {
+    color: white;
+}
+.projeto-central {
+    grid-column: 1 / 3;
+    width: 400px;
+    justify-self: center;
+}
