@@ -141,7 +141,8 @@ h1 {
 h1,
 .sobre-mim h2,
 .linguagens h2,
-.interesses h2 {
+.interesses h2,
+.inspiracao h2 {
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
 }
@@ -342,6 +343,7 @@ h1,
     .sobre-mim,
     .linguagens,
     .interesses,
+    .inspiracao,
     .pagina-projetos,
     .pagina-certificados,
     .pagina-contato {
@@ -393,4 +395,22 @@ h1,
     .lista-contatos {
         grid-template-columns: 1fr;
     }
+}
+.inspiracao {
+    margin-top: 60px;
+    margin-left: 180px;
+    margin-right: 100px;
+    margin-bottom: 60px;
+}
+.inspiracao h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.inspiracao p {
+    color: #C5CCD6;
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: left;
+    max-width: 900px;
 }
