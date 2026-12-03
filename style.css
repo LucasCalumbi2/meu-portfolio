@@ -324,6 +324,20 @@ h1,
 .contato a:hover {
     color: white;
 }
+.botao-sobre {
+    background-color: #152338;
+    color: #38BDF8;
+    border: 1px solid #38BDF8;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.botao-sobre:hover {
+    background-color: #1E3048;
+    color: white;
+}
 @media (max-width: 1150px) {
     .sobre-mim,
     .linguagens,
