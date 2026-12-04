@@ -2,7 +2,7 @@
 
 ## Sobre o projeto
 
-Este projeto é um site de portfólio pessoal desenvolvido para apresentar um pouco sobre mim, meus conhecimentos, projetos e certificados.
+Este projeto é um site de portfólio pessoal desenvolvido para apresentar um pouco sobre mim, meus conhecimentos, projetos e certificados.<br>
 link para acessar o site do portfólio: [https://lucascalumbi2.github.io/meu-portfolio/](https://lucascalumbi2.github.io/meu-portfolio/) 
 
 ## Tecnologias utilizadas
